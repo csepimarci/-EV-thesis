@@ -1,0 +1,721 @@
+date,group,accidents,killed,serious,slight
+2016-01-01,Car–pedestrian,54,0,13,41
+2016-01-01,Car–bicycle,51,0,6,45
+2016-01-01,Car–motorcycle,7,0,2,5
+2016-01-01,Car–car,108,0,13,95
+2016-01-01,Car–truck/bus/tram,22,0,1,21
+2016-01-01,No car,45,1,5,39
+2016-02-01,Car–pedestrian,51,0,8,43
+2016-02-01,Car–bicycle,60,0,6,54
+2016-02-01,Car–motorcycle,5,0,1,4
+2016-02-01,Car–car,106,0,3,103
+2016-02-01,Car–truck/bus/tram,42,0,1,41
+2016-02-01,No car,37,0,8,29
+2016-03-01,Car–pedestrian,30,0,3,27
+2016-03-01,Car–bicycle,52,0,1,51
+2016-03-01,Car–motorcycle,18,0,2,16
+2016-03-01,Car–car,118,0,4,114
+2016-03-01,Car–truck/bus/tram,19,0,1,18
+2016-03-01,No car,46,1,5,40
+2016-04-01,Car–pedestrian,38,0,3,35
+2016-04-01,Car–bicycle,86,0,2,84
+2016-04-01,Car–motorcycle,41,0,4,37
+2016-04-01,Car–car,126,0,4,122
+2016-04-01,Car–truck/bus/tram,41,0,3,38
+2016-04-01,No car,89,0,15,74
+2016-05-01,Car–pedestrian,44,1,4,39
+2016-05-01,Car–bicycle,108,0,3,105
+2016-05-01,Car–motorcycle,51,0,8,43
+2016-05-01,Car–car,133,0,8,125
+2016-05-01,Car–truck/bus/tram,23,0,0,23
+2016-05-01,No car,103,0,19,84
+2016-06-01,Car–pedestrian,29,0,3,26
+2016-06-01,Car–bicycle,154,0,15,139
+2016-06-01,Car–motorcycle,74,1,7,66
+2016-06-01,Car–car,125,0,4,121
+2016-06-01,Car–truck/bus/tram,24,0,1,23
+2016-06-01,No car,140,2,19,119
+2016-07-01,Car–pedestrian,36,0,3,33
+2016-07-01,Car–bicycle,140,1,10,129
+2016-07-01,Car–motorcycle,84,0,11,73
+2016-07-01,Car–car,121,0,6,115
+2016-07-01,Car–truck/bus/tram,34,1,1,32
+2016-07-01,No car,157,0,26,131
+2016-08-01,Car–pedestrian,24,0,5,19
+2016-08-01,Car–bicycle,112,0,13,99
+2016-08-01,Car–motorcycle,56,0,7,49
+2016-08-01,Car–car,94,0,5,89
+2016-08-01,Car–truck/bus/tram,27,0,3,24
+2016-08-01,No car,114,1,17,96
+2016-09-01,Car–pedestrian,33,0,8,25
+2016-09-01,Car–bicycle,153,0,10,143
+2016-09-01,Car–motorcycle,70,0,11,59
+2016-09-01,Car–car,131,0,4,127
+2016-09-01,Car–truck/bus/tram,29,0,0,29
+2016-09-01,No car,157,1,27,129
+2016-10-01,Car–pedestrian,37,1,8,28
+2016-10-01,Car–bicycle,90,0,7,83
+2016-10-01,Car–motorcycle,34,0,4,30
+2016-10-01,Car–car,136,1,2,133
+2016-10-01,Car–truck/bus/tram,31,0,3,28
+2016-10-01,No car,93,1,22,70
+2016-11-01,Car–pedestrian,52,2,18,32
+2016-11-01,Car–bicycle,108,0,6,102
+2016-11-01,Car–motorcycle,16,0,2,14
+2016-11-01,Car–car,132,0,5,127
+2016-11-01,Car–truck/bus/tram,31,0,2,29
+2016-11-01,No car,48,0,2,46
+2016-12-01,Car–pedestrian,53,0,6,47
+2016-12-01,Car–bicycle,66,0,2,64
+2016-12-01,Car–motorcycle,10,0,1,9
+2016-12-01,Car–car,105,0,3,102
+2016-12-01,Car–truck/bus/tram,29,0,0,29
+2016-12-01,No car,44,0,8,36
+2017-01-01,Car–pedestrian,39,1,5,33
+2017-01-01,Car–bicycle,17,0,2,15
+2017-01-01,Car–motorcycle,1,0,0,1
+2017-01-01,Car–car,134,0,4,130
+2017-01-01,Car–truck/bus/tram,32,0,3,29
+2017-01-01,No car,25,1,5,19
+2017-02-01,Car–pedestrian,33,1,6,26
+2017-02-01,Car–bicycle,47,0,3,44
+2017-02-01,Car–motorcycle,15,0,3,12
+2017-02-01,Car–car,111,1,9,101
+2017-02-01,Car–truck/bus/tram,27,0,5,22
+2017-02-01,No car,38,0,6,32
+2017-03-01,Car–pedestrian,38,0,10,28
+2017-03-01,Car–bicycle,85,0,9,76
+2017-03-01,Car–motorcycle,39,1,4,34
+2017-03-01,Car–car,119,0,3,116
+2017-03-01,Car–truck/bus/tram,26,0,1,25
+2017-03-01,No car,85,1,10,74
+2017-04-01,Car–pedestrian,23,0,8,15
+2017-04-01,Car–bicycle,82,0,8,74
+2017-04-01,Car–motorcycle,41,0,4,37
+2017-04-01,Car–car,102,0,1,101
+2017-04-01,Car–truck/bus/tram,24,0,2,22
+2017-04-01,No car,66,0,11,55
+2017-05-01,Car–pedestrian,33,0,7,26
+2017-05-01,Car–bicycle,138,0,10,128
+2017-05-01,Car–motorcycle,50,0,11,39
+2017-05-01,Car–car,116,0,4,112
+2017-05-01,Car–truck/bus/tram,31,0,5,26
+2017-05-01,No car,140,0,22,118
+2017-06-01,Car–pedestrian,23,1,8,14
+2017-06-01,Car–bicycle,149,0,13,136
+2017-06-01,Car–motorcycle,70,0,13,57
+2017-06-01,Car–car,100,0,4,96
+2017-06-01,Car–truck/bus/tram,23,0,2,21
+2017-06-01,No car,168,2,28,138
+2017-07-01,Car–pedestrian,21,0,3,18
+2017-07-01,Car–bicycle,160,0,15,145
+2017-07-01,Car–motorcycle,92,0,16,76
+2017-07-01,Car–car,130,0,8,122
+2017-07-01,Car–truck/bus/tram,28,0,2,26
+2017-07-01,No car,147,0,26,121
+2017-08-01,Car–pedestrian,21,0,6,15
+2017-08-01,Car–bicycle,115,0,10,105
+2017-08-01,Car–motorcycle,51,0,10,41
+2017-08-01,Car–car,78,0,5,73
+2017-08-01,Car–truck/bus/tram,23,0,1,22
+2017-08-01,No car,126,1,22,103
+2017-09-01,Car–pedestrian,24,0,5,19
+2017-09-01,Car–bicycle,104,0,3,101
+2017-09-01,Car–motorcycle,35,1,6,28
+2017-09-01,Car–car,108,1,5,102
+2017-09-01,Car–truck/bus/tram,48,0,4,44
+2017-09-01,No car,83,4,12,67
+2017-10-01,Car–pedestrian,55,0,5,50
+2017-10-01,Car–bicycle,116,0,10,106
+2017-10-01,Car–motorcycle,36,0,8,28
+2017-10-01,Car–car,125,0,4,121
+2017-10-01,Car–truck/bus/tram,35,0,2,33
+2017-10-01,No car,102,1,10,91
+2017-11-01,Car–pedestrian,43,0,9,34
+2017-11-01,Car–bicycle,90,0,9,81
+2017-11-01,Car–motorcycle,19,0,2,17
+2017-11-01,Car–car,120,1,7,112
+2017-11-01,Car–truck/bus/tram,35,0,1,34
+2017-11-01,No car,70,1,13,56
+2017-12-01,Car–pedestrian,51,2,7,42
+2017-12-01,Car–bicycle,53,0,4,49
+2017-12-01,Car–motorcycle,8,0,1,7
+2017-12-01,Car–car,118,0,5,113
+2017-12-01,Car–truck/bus/tram,32,0,3,29
+2017-12-01,No car,39,1,7,31
+2018-01-01,Car–pedestrian,48,0,12,36
+2018-01-01,Car–bicycle,56,1,4,51
+2018-01-01,Car–motorcycle,7,0,1,6
+2018-01-01,Car–car,107,0,4,103
+2018-01-01,Car–truck/bus/tram,19,0,2,17
+2018-01-01,No car,47,1,6,40
+2018-02-01,Car–pedestrian,37,0,5,32
+2018-02-01,Car–bicycle,39,0,6,33
+2018-02-01,Car–motorcycle,3,0,2,1
+2018-02-01,Car–car,117,0,7,110
+2018-02-01,Car–truck/bus/tram,33,0,1,32
+2018-02-01,No car,20,0,2,18
+2018-03-01,Car–pedestrian,37,0,6,31
+2018-03-01,Car–bicycle,70,0,4,66
+2018-03-01,Car–motorcycle,16,0,1,15
+2018-03-01,Car–car,132,0,5,127
+2018-03-01,Car–truck/bus/tram,31,0,1,30
+2018-03-01,No car,42,0,7,35
+2018-04-01,Car–pedestrian,21,0,4,17
+2018-04-01,Car–bicycle,139,0,13,126
+2018-04-01,Car–motorcycle,64,0,13,51
+2018-04-01,Car–car,116,0,6,110
+2018-04-01,Car–truck/bus/tram,31,0,2,29
+2018-04-01,No car,107,0,18,89
+2018-05-01,Car–pedestrian,27,0,6,21
+2018-05-01,Car–bicycle,136,0,15,121
+2018-05-01,Car–motorcycle,65,0,15,50
+2018-05-01,Car–car,120,0,11,109
+2018-05-01,Car–truck/bus/tram,25,0,2,23
+2018-05-01,No car,126,1,14,111
+2018-06-01,Car–pedestrian,27,0,4,23
+2018-06-01,Car–bicycle,178,0,21,157
+2018-06-01,Car–motorcycle,63,1,13,49
+2018-06-01,Car–car,114,0,3,111
+2018-06-01,Car–truck/bus/tram,36,0,2,34
+2018-06-01,No car,156,1,22,133
+2018-07-01,Car–pedestrian,39,0,4,35
+2018-07-01,Car–bicycle,193,0,23,170
+2018-07-01,Car–motorcycle,78,0,9,69
+2018-07-01,Car–car,115,1,8,106
+2018-07-01,Car–truck/bus/tram,45,0,3,42
+2018-07-01,No car,199,3,28,168
+2018-08-01,Car–pedestrian,24,1,4,19
+2018-08-01,Car–bicycle,102,0,8,94
+2018-08-01,Car–motorcycle,52,0,8,44
+2018-08-01,Car–car,83,0,0,83
+2018-08-01,Car–truck/bus/tram,22,0,0,22
+2018-08-01,No car,131,1,14,116
+2018-09-01,Car–pedestrian,28,0,4,24
+2018-09-01,Car–bicycle,141,0,10,131
+2018-09-01,Car–motorcycle,55,0,11,44
+2018-09-01,Car–car,130,0,3,127
+2018-09-01,Car–truck/bus/tram,32,0,2,30
+2018-09-01,No car,113,0,21,92
+2018-10-01,Car–pedestrian,46,0,11,35
+2018-10-01,Car–bicycle,130,0,9,121
+2018-10-01,Car–motorcycle,82,2,10,70
+2018-10-01,Car–car,117,0,5,112
+2018-10-01,Car–truck/bus/tram,33,0,5,28
+2018-10-01,No car,107,2,18,87
+2018-11-01,Car–pedestrian,60,1,16,43
+2018-11-01,Car–bicycle,96,0,5,91
+2018-11-01,Car–motorcycle,23,0,5,18
+2018-11-01,Car–car,120,0,5,115
+2018-11-01,Car–truck/bus/tram,31,0,4,27
+2018-11-01,No car,75,1,12,62
+2018-12-01,Car–pedestrian,43,0,11,32
+2018-12-01,Car–bicycle,40,0,1,39
+2018-12-01,Car–motorcycle,9,0,2,7
+2018-12-01,Car–car,109,0,6,103
+2018-12-01,Car–truck/bus/tram,26,0,2,24
+2018-12-01,No car,57,0,9,48
+2019-01-01,Car–pedestrian,37,0,7,30
+2019-01-01,Car–bicycle,33,0,3,30
+2019-01-01,Car–motorcycle,2,0,0,2
+2019-01-01,Car–car,109,0,4,105
+2019-01-01,Car–truck/bus/tram,18,0,1,17
+2019-01-01,No car,30,1,3,26
+2019-02-01,Car–pedestrian,32,0,7,25
+2019-02-01,Car–bicycle,60,1,8,51
+2019-02-01,Car–motorcycle,7,0,1,6
+2019-02-01,Car–car,86,0,2,84
+2019-02-01,Car–truck/bus/tram,29,0,1,28
+2019-02-01,No car,58,0,11,47
+2019-03-01,Car–pedestrian,33,0,5,28
+2019-03-01,Car–bicycle,86,0,8,78
+2019-03-01,Car–motorcycle,17,0,2,15
+2019-03-01,Car–car,101,1,4,96
+2019-03-01,Car–truck/bus/tram,38,0,4,34
+2019-03-01,No car,73,0,11,62
+2019-04-01,Car–pedestrian,17,0,2,15
+2019-04-01,Car–bicycle,114,0,9,105
+2019-04-01,Car–motorcycle,42,0,7,35
+2019-04-01,Car–car,87,1,4,82
+2019-04-01,Car–truck/bus/tram,20,0,3,17
+2019-04-01,No car,103,0,21,82
+2019-05-01,Car–pedestrian,41,0,6,35
+2019-05-01,Car–bicycle,98,0,13,85
+2019-05-01,Car–motorcycle,36,0,7,29
+2019-05-01,Car–car,111,0,5,106
+2019-05-01,Car–truck/bus/tram,29,0,1,28
+2019-05-01,No car,94,1,21,72
+2019-06-01,Car–pedestrian,33,1,6,26
+2019-06-01,Car–bicycle,171,1,14,156
+2019-06-01,Car–motorcycle,79,0,9,70
+2019-06-01,Car–car,95,0,6,89
+2019-06-01,Car–truck/bus/tram,15,0,1,14
+2019-06-01,No car,155,0,31,124
+2019-07-01,Car–pedestrian,30,1,3,26
+2019-07-01,Car–bicycle,218,0,17,201
+2019-07-01,Car–motorcycle,86,1,10,75
+2019-07-01,Car–car,118,0,6,112
+2019-07-01,Car–truck/bus/tram,35,0,3,32
+2019-07-01,No car,206,1,33,172
+2019-08-01,Car–pedestrian,17,1,4,12
+2019-08-01,Car–bicycle,118,0,6,112
+2019-08-01,Car–motorcycle,33,0,2,31
+2019-08-01,Car–car,88,0,3,85
+2019-08-01,Car–truck/bus/tram,23,0,2,21
+2019-08-01,No car,134,0,22,112
+2019-09-01,Car–pedestrian,36,0,9,27
+2019-09-01,Car–bicycle,123,0,6,117
+2019-09-01,Car–motorcycle,55,0,11,44
+2019-09-01,Car–car,103,0,2,101
+2019-09-01,Car–truck/bus/tram,29,0,2,27
+2019-09-01,No car,158,2,22,134
+2019-10-01,Car–pedestrian,40,0,9,31
+2019-10-01,Car–bicycle,117,0,8,109
+2019-10-01,Car–motorcycle,48,0,8,40
+2019-10-01,Car–car,137,0,6,131
+2019-10-01,Car–truck/bus/tram,35,0,1,34
+2019-10-01,No car,107,0,18,89
+2019-11-01,Car–pedestrian,30,0,4,26
+2019-11-01,Car–bicycle,111,0,9,102
+2019-11-01,Car–motorcycle,21,0,3,18
+2019-11-01,Car–car,93,0,2,91
+2019-11-01,Car–truck/bus/tram,36,0,2,34
+2019-11-01,No car,79,0,16,63
+2019-12-01,Car–pedestrian,42,1,6,35
+2019-12-01,Car–bicycle,78,0,4,74
+2019-12-01,Car–motorcycle,9,0,0,9
+2019-12-01,Car–car,99,0,7,92
+2019-12-01,Car–truck/bus/tram,31,0,3,28
+2019-12-01,No car,67,0,7,60
+2020-01-01,Car–pedestrian,26,0,6,20
+2020-01-01,Car–bicycle,54,0,2,52
+2020-01-01,Car–motorcycle,11,0,3,8
+2020-01-01,Car–car,104,0,3,101
+2020-01-01,Car–truck/bus/tram,21,0,1,20
+2020-01-01,No car,73,0,9,64
+2020-02-01,Car–pedestrian,38,2,5,31
+2020-02-01,Car–bicycle,70,0,7,63
+2020-02-01,Car–motorcycle,8,0,2,6
+2020-02-01,Car–car,103,0,5,98
+2020-02-01,Car–truck/bus/tram,27,0,1,26
+2020-02-01,No car,51,1,8,42
+2020-03-01,Car–pedestrian,22,1,3,18
+2020-03-01,Car–bicycle,66,0,6,60
+2020-03-01,Car–motorcycle,14,0,4,10
+2020-03-01,Car–car,73,0,4,69
+2020-03-01,Car–truck/bus/tram,17,0,0,17
+2020-03-01,No car,56,0,8,48
+2020-04-01,Car–pedestrian,14,0,5,9
+2020-04-01,Car–bicycle,84,0,7,77
+2020-04-01,Car–motorcycle,26,0,6,20
+2020-04-01,Car–car,46,0,1,45
+2020-04-01,Car–truck/bus/tram,14,0,0,14
+2020-04-01,No car,91,0,15,76
+2020-05-01,Car–pedestrian,16,0,2,14
+2020-05-01,Car–bicycle,111,0,5,106
+2020-05-01,Car–motorcycle,34,0,5,29
+2020-05-01,Car–car,67,2,1,64
+2020-05-01,Car–truck/bus/tram,13,0,0,13
+2020-05-01,No car,125,1,17,107
+2020-06-01,Car–pedestrian,23,0,4,19
+2020-06-01,Car–bicycle,133,1,20,112
+2020-06-01,Car–motorcycle,38,0,7,31
+2020-06-01,Car–car,89,0,4,85
+2020-06-01,Car–truck/bus/tram,24,0,2,22
+2020-06-01,No car,147,0,23,124
+2020-07-01,Car–pedestrian,22,0,3,19
+2020-07-01,Car–bicycle,184,1,9,174
+2020-07-01,Car–motorcycle,62,0,9,53
+2020-07-01,Car–car,88,0,2,86
+2020-07-01,Car–truck/bus/tram,27,0,2,25
+2020-07-01,No car,246,2,35,209
+2020-08-01,Car–pedestrian,21,0,5,16
+2020-08-01,Car–bicycle,134,0,13,121
+2020-08-01,Car–motorcycle,28,0,4,24
+2020-08-01,Car–car,78,0,4,74
+2020-08-01,Car–truck/bus/tram,19,0,1,18
+2020-08-01,No car,159,0,27,132
+2020-09-01,Car–pedestrian,22,1,4,17
+2020-09-01,Car–bicycle,151,0,12,139
+2020-09-01,Car–motorcycle,49,0,10,39
+2020-09-01,Car–car,92,0,0,92
+2020-09-01,Car–truck/bus/tram,29,0,4,25
+2020-09-01,No car,173,1,26,146
+2020-10-01,Car–pedestrian,35,1,9,25
+2020-10-01,Car–bicycle,122,0,11,111
+2020-10-01,Car–motorcycle,43,1,7,35
+2020-10-01,Car–car,99,0,7,92
+2020-10-01,Car–truck/bus/tram,38,0,2,36
+2020-10-01,No car,120,0,13,107
+2020-11-01,Car–pedestrian,16,1,5,10
+2020-11-01,Car–bicycle,81,1,7,73
+2020-11-01,Car–motorcycle,18,0,2,16
+2020-11-01,Car–car,65,0,6,59
+2020-11-01,Car–truck/bus/tram,18,0,1,17
+2020-11-01,No car,73,0,9,64
+2020-12-01,Car–pedestrian,30,0,5,25
+2020-12-01,Car–bicycle,62,0,1,61
+2020-12-01,Car–motorcycle,13,0,4,9
+2020-12-01,Car–car,72,0,3,69
+2020-12-01,Car–truck/bus/tram,16,0,2,14
+2020-12-01,No car,70,1,11,58
+2021-01-01,Car–pedestrian,11,0,3,8
+2021-01-01,Car–bicycle,35,0,4,31
+2021-01-01,Car–motorcycle,2,0,0,2
+2021-01-01,Car–car,59,0,3,56
+2021-01-01,Car–truck/bus/tram,13,0,0,13
+2021-01-01,No car,36,0,7,29
+2021-02-01,Car–pedestrian,25,0,5,20
+2021-02-01,Car–bicycle,48,0,3,45
+2021-02-01,Car–motorcycle,8,0,3,5
+2021-02-01,Car–car,61,0,3,58
+2021-02-01,Car–truck/bus/tram,21,0,1,20
+2021-02-01,No car,56,1,8,47
+2021-03-01,Car–pedestrian,22,0,3,19
+2021-03-01,Car–bicycle,65,0,8,57
+2021-03-01,Car–motorcycle,13,0,1,12
+2021-03-01,Car–car,79,0,3,76
+2021-03-01,Car–truck/bus/tram,13,0,1,12
+2021-03-01,No car,77,0,16,61
+2021-04-01,Car–pedestrian,26,0,5,21
+2021-04-01,Car–bicycle,70,0,9,61
+2021-04-01,Car–motorcycle,27,0,5,22
+2021-04-01,Car–car,69,0,4,65
+2021-04-01,Car–truck/bus/tram,13,0,1,12
+2021-04-01,No car,109,0,20,89
+2021-05-01,Car–pedestrian,22,0,3,19
+2021-05-01,Car–bicycle,89,0,4,85
+2021-05-01,Car–motorcycle,26,0,2,24
+2021-05-01,Car–car,65,0,2,63
+2021-05-01,Car–truck/bus/tram,22,0,1,21
+2021-05-01,No car,123,1,19,103
+2021-06-01,Car–pedestrian,28,0,7,21
+2021-06-01,Car–bicycle,175,0,19,156
+2021-06-01,Car–motorcycle,46,0,5,41
+2021-06-01,Car–car,91,0,4,87
+2021-06-01,Car–truck/bus/tram,31,0,4,27
+2021-06-01,No car,224,0,31,193
+2021-07-01,Car–pedestrian,25,0,6,19
+2021-07-01,Car–bicycle,151,1,19,131
+2021-07-01,Car–motorcycle,52,0,10,42
+2021-07-01,Car–car,104,0,1,103
+2021-07-01,Car–truck/bus/tram,28,0,4,24
+2021-07-01,No car,221,1,22,198
+2021-08-01,Car–pedestrian,15,0,4,11
+2021-08-01,Car–bicycle,101,0,12,89
+2021-08-01,Car–motorcycle,36,0,5,31
+2021-08-01,Car–car,84,1,4,79
+2021-08-01,Car–truck/bus/tram,29,0,3,26
+2021-08-01,No car,163,1,26,136
+2021-09-01,Car–pedestrian,24,1,4,19
+2021-09-01,Car–bicycle,137,0,8,129
+2021-09-01,Car–motorcycle,43,0,8,35
+2021-09-01,Car–car,109,1,6,102
+2021-09-01,Car–truck/bus/tram,41,0,3,38
+2021-09-01,No car,211,0,30,181
+2021-10-01,Car–pedestrian,22,1,4,17
+2021-10-01,Car–bicycle,132,0,6,126
+2021-10-01,Car–motorcycle,36,0,5,31
+2021-10-01,Car–car,111,0,2,109
+2021-10-01,Car–truck/bus/tram,29,0,4,25
+2021-10-01,No car,127,0,12,115
+2021-11-01,Car–pedestrian,28,0,5,23
+2021-11-01,Car–bicycle,96,0,1,95
+2021-11-01,Car–motorcycle,21,0,5,16
+2021-11-01,Car–car,96,0,2,94
+2021-11-01,Car–truck/bus/tram,24,0,3,21
+2021-11-01,No car,81,0,8,73
+2021-12-01,Car–pedestrian,28,0,3,25
+2021-12-01,Car–bicycle,63,0,4,59
+2021-12-01,Car–motorcycle,11,0,1,10
+2021-12-01,Car–car,107,0,3,104
+2021-12-01,Car–truck/bus/tram,20,0,1,19
+2021-12-01,No car,42,0,5,37
+2022-01-01,Car–pedestrian,32,0,7,25
+2022-01-01,Car–bicycle,43,0,5,38
+2022-01-01,Car–motorcycle,10,0,1,9
+2022-01-01,Car–car,92,0,4,88
+2022-01-01,Car–truck/bus/tram,13,0,1,12
+2022-01-01,No car,53,1,8,44
+2022-02-01,Car–pedestrian,29,0,6,23
+2022-02-01,Car–bicycle,60,0,2,58
+2022-02-01,Car–motorcycle,6,0,3,3
+2022-02-01,Car–car,73,0,1,72
+2022-02-01,Car–truck/bus/tram,19,0,0,19
+2022-02-01,No car,59,0,6,53
+2022-03-01,Car–pedestrian,24,0,5,19
+2022-03-01,Car–bicycle,89,0,9,80
+2022-03-01,Car–motorcycle,30,1,5,24
+2022-03-01,Car–car,100,0,3,97
+2022-03-01,Car–truck/bus/tram,31,0,2,29
+2022-03-01,No car,115,2,21,92
+2022-04-01,Car–pedestrian,22,0,3,19
+2022-04-01,Car–bicycle,80,0,1,79
+2022-04-01,Car–motorcycle,19,0,1,18
+2022-04-01,Car–car,74,0,2,72
+2022-04-01,Car–truck/bus/tram,25,0,2,23
+2022-04-01,No car,99,1,19,79
+2022-05-01,Car–pedestrian,26,0,5,21
+2022-05-01,Car–bicycle,166,0,7,159
+2022-05-01,Car–motorcycle,43,0,7,36
+2022-05-01,Car–car,112,0,5,107
+2022-05-01,Car–truck/bus/tram,38,0,3,35
+2022-05-01,No car,159,2,14,143
+2022-06-01,Car–pedestrian,18,0,3,15
+2022-06-01,Car–bicycle,134,0,5,129
+2022-06-01,Car–motorcycle,41,0,6,35
+2022-06-01,Car–car,77,0,6,71
+2022-06-01,Car–truck/bus/tram,29,0,0,29
+2022-06-01,No car,178,1,28,149
+2022-07-01,Car–pedestrian,23,0,2,21
+2022-07-01,Car–bicycle,155,0,8,147
+2022-07-01,Car–motorcycle,44,0,7,37
+2022-07-01,Car–car,92,0,3,89
+2022-07-01,Car–truck/bus/tram,44,0,5,39
+2022-07-01,No car,214,1,32,181
+2022-08-01,Car–pedestrian,17,0,3,14
+2022-08-01,Car–bicycle,119,1,8,110
+2022-08-01,Car–motorcycle,48,0,10,38
+2022-08-01,Car–car,75,1,1,73
+2022-08-01,Car–truck/bus/tram,29,0,3,26
+2022-08-01,No car,165,0,20,145
+2022-09-01,Car–pedestrian,32,0,6,26
+2022-09-01,Car–bicycle,118,0,8,110
+2022-09-01,Car–motorcycle,44,0,4,40
+2022-09-01,Car–car,102,0,5,97
+2022-09-01,Car–truck/bus/tram,28,0,2,26
+2022-09-01,No car,151,1,25,125
+2022-10-01,Car–pedestrian,26,0,4,22
+2022-10-01,Car–bicycle,134,0,11,123
+2022-10-01,Car–motorcycle,49,0,8,41
+2022-10-01,Car–car,92,0,5,87
+2022-10-01,Car–truck/bus/tram,32,0,3,29
+2022-10-01,No car,129,1,18,110
+2022-11-01,Car–pedestrian,28,1,5,22
+2022-11-01,Car–bicycle,112,0,7,105
+2022-11-01,Car–motorcycle,28,0,1,27
+2022-11-01,Car–car,120,0,4,116
+2022-11-01,Car–truck/bus/tram,40,0,2,38
+2022-11-01,No car,92,0,10,82
+2022-12-01,Car–pedestrian,26,0,3,23
+2022-12-01,Car–bicycle,54,0,5,49
+2022-12-01,Car–motorcycle,8,0,3,5
+2022-12-01,Car–car,111,0,8,103
+2022-12-01,Car–truck/bus/tram,29,0,0,29
+2022-12-01,No car,71,1,9,61
+2023-01-01,Car–pedestrian,40,0,2,38
+2023-01-01,Car–bicycle,52,1,1,50
+2023-01-01,Car–motorcycle,4,0,0,4
+2023-01-01,Car–car,83,0,3,80
+2023-01-01,Car–truck/bus/tram,22,0,2,20
+2023-01-01,No car,55,0,12,43
+2023-02-01,Car–pedestrian,38,0,3,35
+2023-02-01,Car–bicycle,59,0,2,57
+2023-02-01,Car–motorcycle,10,0,0,10
+2023-02-01,Car–car,82,0,3,79
+2023-02-01,Car–truck/bus/tram,22,0,3,19
+2023-02-01,No car,59,0,9,50
+2023-03-01,Car–pedestrian,24,0,6,18
+2023-03-01,Car–bicycle,101,0,5,96
+2023-03-01,Car–motorcycle,25,0,5,20
+2023-03-01,Car–car,102,0,1,101
+2023-03-01,Car–truck/bus/tram,41,0,2,39
+2023-03-01,No car,94,1,12,81
+2023-04-01,Car–pedestrian,21,0,3,18
+2023-04-01,Car–bicycle,70,0,4,66
+2023-04-01,Car–motorcycle,21,0,2,19
+2023-04-01,Car–car,71,0,0,71
+2023-04-01,Car–truck/bus/tram,30,0,1,29
+2023-04-01,No car,82,0,10,72
+2023-05-01,Car–pedestrian,25,0,0,25
+2023-05-01,Car–bicycle,140,0,12,128
+2023-05-01,Car–motorcycle,34,0,5,29
+2023-05-01,Car–car,81,0,1,80
+2023-05-01,Car–truck/bus/tram,30,0,1,29
+2023-05-01,No car,143,0,15,128
+2023-06-01,Car–pedestrian,24,0,2,22
+2023-06-01,Car–bicycle,157,0,13,144
+2023-06-01,Car–motorcycle,57,0,9,48
+2023-06-01,Car–car,97,0,4,93
+2023-06-01,Car–truck/bus/tram,33,0,3,30
+2023-06-01,No car,250,1,39,210
+2023-07-01,Car–pedestrian,23,1,4,18
+2023-07-01,Car–bicycle,166,0,9,157
+2023-07-01,Car–motorcycle,54,0,7,47
+2023-07-01,Car–car,98,0,2,96
+2023-07-01,Car–truck/bus/tram,35,0,2,33
+2023-07-01,No car,223,0,29,194
+2023-08-01,Car–pedestrian,17,0,5,12
+2023-08-01,Car–bicycle,94,0,3,91
+2023-08-01,Car–motorcycle,28,0,5,23
+2023-08-01,Car–car,65,0,3,62
+2023-08-01,Car–truck/bus/tram,23,0,2,21
+2023-08-01,No car,147,1,14,132
+2023-09-01,Car–pedestrian,33,0,4,29
+2023-09-01,Car–bicycle,126,0,7,119
+2023-09-01,Car–motorcycle,58,1,5,52
+2023-09-01,Car–car,88,0,0,88
+2023-09-01,Car–truck/bus/tram,38,0,1,37
+2023-09-01,No car,219,0,18,201
+2023-10-01,Car–pedestrian,36,1,6,29
+2023-10-01,Car–bicycle,158,0,8,150
+2023-10-01,Car–motorcycle,51,0,4,47
+2023-10-01,Car–car,97,0,2,95
+2023-10-01,Car–truck/bus/tram,40,0,2,38
+2023-10-01,No car,164,1,19,144
+2023-11-01,Car–pedestrian,44,0,8,36
+2023-11-01,Car–bicycle,88,0,3,85
+2023-11-01,Car–motorcycle,22,0,4,18
+2023-11-01,Car–car,123,0,2,121
+2023-11-01,Car–truck/bus/tram,34,0,1,33
+2023-11-01,No car,94,0,10,84
+2023-12-01,Car–pedestrian,34,0,3,31
+2023-12-01,Car–bicycle,36,0,3,33
+2023-12-01,Car–motorcycle,5,0,0,5
+2023-12-01,Car–car,89,0,2,87
+2023-12-01,Car–truck/bus/tram,25,0,2,23
+2023-12-01,No car,44,1,5,38
+2024-01-01,Car–pedestrian,36,0,4,32
+2024-01-01,Car–bicycle,42,0,5,37
+2024-01-01,Car–motorcycle,3,0,1,2
+2024-01-01,Car–car,90,0,2,88
+2024-01-01,Car–truck/bus/tram,19,0,1,18
+2024-01-01,No car,52,2,10,40
+2024-02-01,Car–pedestrian,17,0,2,15
+2024-02-01,Car–bicycle,66,0,1,65
+2024-02-01,Car–motorcycle,19,0,4,15
+2024-02-01,Car–car,73,0,1,72
+2024-02-01,Car–truck/bus/tram,23,0,1,22
+2024-02-01,No car,66,0,9,57
+2024-03-01,Car–pedestrian,34,0,4,30
+2024-03-01,Car–bicycle,90,0,3,87
+2024-03-01,Car–motorcycle,20,0,3,17
+2024-03-01,Car–car,86,0,2,84
+2024-03-01,Car–truck/bus/tram,33,0,2,31
+2024-03-01,No car,85,1,7,77
+2024-04-01,Car–pedestrian,32,0,6,26
+2024-04-01,Car–bicycle,101,0,5,96
+2024-04-01,Car–motorcycle,36,0,2,34
+2024-04-01,Car–car,130,0,4,126
+2024-04-01,Car–truck/bus/tram,42,0,2,40
+2024-04-01,No car,144,1,20,123
+2024-05-01,Car–pedestrian,38,0,9,29
+2024-05-01,Car–bicycle,131,0,7,124
+2024-05-01,Car–motorcycle,34,0,5,29
+2024-05-01,Car–car,97,0,5,92
+2024-05-01,Car–truck/bus/tram,34,0,1,33
+2024-05-01,No car,157,0,21,136
+2024-06-01,Car–pedestrian,45,0,5,40
+2024-06-01,Car–bicycle,121,0,6,115
+2024-06-01,Car–motorcycle,52,0,4,48
+2024-06-01,Car–car,106,0,4,102
+2024-06-01,Car–truck/bus/tram,39,1,3,35
+2024-06-01,No car,183,0,28,155
+2024-07-01,Car–pedestrian,24,0,6,18
+2024-07-01,Car–bicycle,162,0,10,152
+2024-07-01,Car–motorcycle,57,0,9,48
+2024-07-01,Car–car,108,0,2,106
+2024-07-01,Car–truck/bus/tram,47,0,2,45
+2024-07-01,No car,244,2,27,215
+2024-08-01,Car–pedestrian,23,0,1,22
+2024-08-01,Car–bicycle,111,1,4,106
+2024-08-01,Car–motorcycle,38,0,8,30
+2024-08-01,Car–car,92,1,4,87
+2024-08-01,Car–truck/bus/tram,40,0,1,39
+2024-08-01,No car,184,0,27,157
+2024-09-01,Car–pedestrian,41,1,5,35
+2024-09-01,Car–bicycle,129,0,10,119
+2024-09-01,Car–motorcycle,40,0,5,35
+2024-09-01,Car–car,86,0,3,83
+2024-09-01,Car–truck/bus/tram,34,0,1,33
+2024-09-01,No car,162,0,22,140
+2024-10-01,Car–pedestrian,33,1,3,29
+2024-10-01,Car–bicycle,125,0,7,118
+2024-10-01,Car–motorcycle,30,0,2,28
+2024-10-01,Car–car,94,1,2,91
+2024-10-01,Car–truck/bus/tram,41,0,3,38
+2024-10-01,No car,120,1,18,101
+2024-11-01,Car–pedestrian,35,0,6,29
+2024-11-01,Car–bicycle,91,0,4,87
+2024-11-01,Car–motorcycle,20,0,5,15
+2024-11-01,Car–car,74,0,4,70
+2024-11-01,Car–truck/bus/tram,29,0,0,29
+2024-11-01,No car,75,0,9,66
+2024-12-01,Car–pedestrian,45,2,5,38
+2024-12-01,Car–bicycle,47,0,3,44
+2024-12-01,Car–motorcycle,12,0,3,9
+2024-12-01,Car–car,91,0,1,90
+2024-12-01,Car–truck/bus/tram,26,0,0,26
+2024-12-01,No car,58,0,8,50
+2025-01-01,Car–pedestrian,36,0,3,33
+2025-01-01,Car–bicycle,45,0,4,41
+2025-01-01,Car–motorcycle,5,0,0,5
+2025-01-01,Car–car,87,0,5,82
+2025-01-01,Car–truck/bus/tram,24,0,1,23
+2025-01-01,No car,63,0,3,60
+2025-02-01,Car–pedestrian,32,1,2,29
+2025-02-01,Car–bicycle,59,1,0,58
+2025-02-01,Car–motorcycle,10,0,0,10
+2025-02-01,Car–car,93,0,7,86
+2025-02-01,Car–truck/bus/tram,28,0,3,25
+2025-02-01,No car,59,0,7,52
+2025-03-01,Car–pedestrian,27,0,2,25
+2025-03-01,Car–bicycle,77,0,7,70
+2025-03-01,Car–motorcycle,25,0,4,21
+2025-03-01,Car–car,98,0,2,96
+2025-03-01,Car–truck/bus/tram,25,0,1,24
+2025-03-01,No car,100,1,17,82
+2025-04-01,Car–pedestrian,23,0,1,22
+2025-04-01,Car–bicycle,118,0,5,113
+2025-04-01,Car–motorcycle,50,0,5,45
+2025-04-01,Car–car,91,0,2,89
+2025-04-01,Car–truck/bus/tram,43,0,2,41
+2025-04-01,No car,143,0,16,127
+2025-05-01,Car–pedestrian,35,0,7,28
+2025-05-01,Car–bicycle,137,0,8,129
+2025-05-01,Car–motorcycle,46,0,4,42
+2025-05-01,Car–car,88,0,3,85
+2025-05-01,Car–truck/bus/tram,39,1,1,37
+2025-05-01,No car,195,0,29,166
+2025-06-01,Car–pedestrian,21,0,1,20
+2025-06-01,Car–bicycle,141,1,10,130
+2025-06-01,Car–motorcycle,46,1,5,40
+2025-06-01,Car–car,86,0,5,81
+2025-06-01,Car–truck/bus/tram,40,0,0,40
+2025-06-01,No car,214,0,22,192
+2025-07-01,Car–pedestrian,30,0,6,24
+2025-07-01,Car–bicycle,175,0,11,164
+2025-07-01,Car–motorcycle,61,0,9,52
+2025-07-01,Car–car,115,1,5,109
+2025-07-01,Car–truck/bus/tram,45,0,0,45
+2025-07-01,No car,245,2,26,217
+2025-08-01,Car–pedestrian,20,0,1,19
+2025-08-01,Car–bicycle,111,0,7,104
+2025-08-01,Car–motorcycle,37,0,6,31
+2025-08-01,Car–car,69,0,3,66
+2025-08-01,Car–truck/bus/tram,37,0,4,33
+2025-08-01,No car,182,1,21,160
+2025-09-01,Car–pedestrian,22,0,5,17
+2025-09-01,Car–bicycle,143,0,4,139
+2025-09-01,Car–motorcycle,44,0,7,37
+2025-09-01,Car–car,87,0,2,85
+2025-09-01,Car–truck/bus/tram,32,0,2,30
+2025-09-01,No car,181,3,18,160
+2025-10-01,Car–pedestrian,31,0,7,24
+2025-10-01,Car–bicycle,111,0,6,105
+2025-10-01,Car–motorcycle,36,0,3,33
+2025-10-01,Car–car,107,1,4,102
+2025-10-01,Car–truck/bus/tram,50,0,5,45
+2025-10-01,No car,148,2,15,131
+2025-11-01,Car–pedestrian,42,1,7,34
+2025-11-01,Car–bicycle,72,0,2,70
+2025-11-01,Car–motorcycle,33,0,2,31
+2025-11-01,Car–car,121,2,4,115
+2025-11-01,Car–truck/bus/tram,47,0,2,45
+2025-11-01,No car,92,1,11,80
+2025-12-01,Car–pedestrian,28,0,4,24
+2025-12-01,Car–bicycle,52,0,1,51
+2025-12-01,Car–motorcycle,10,1,2,7
+2025-12-01,Car–car,103,0,3,100
+2025-12-01,Car–truck/bus/tram,27,0,4,23
+2025-12-01,No car,69,1,8,60

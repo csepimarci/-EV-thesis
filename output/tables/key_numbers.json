@@ -1,0 +1,26 @@
+{
+  "de_pre_share": 14.74,
+  "at_pre_share": 14.75,
+  "gap_pre": -0.01,
+  "gap_2024": -4.14,
+  "gap_2025": -2.18,
+  "did_2024": -4.14,
+  "pre_corr": 0.89,
+  "de_share_by_year": {
+    "2022": 17.7,
+    "2023": 18.4,
+    "2024": 13.5,
+    "2025": 19.1
+  },
+  "de_bev_by_year": {
+    "2022": 470559,
+    "2023": 524219,
+    "2024": 380609,
+    "2025": 545142
+  },
+  "panel_rows": 576,
+  "countries": 12,
+  "munich_accidents": 49252,
+  "munich_car_hits_ped": 3373,
+  "munich_dark_share": 36.5
+}

@@ -1,0 +1,19 @@
+# raw data (too large; see data/README.md)
+data/raw/
+
+# drafts and office files stay out of the public repo
+*.docx
+*.xlsx
+*.pdf
+~$*
+
+# environments and caches
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db

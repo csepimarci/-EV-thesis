@@ -1,0 +1,12 @@
+country,role,mean_share,mean_gap,sd_gap,trend_gap,corr
+Austria,Main,14.75,-0.005,1.375,-0.023,0.893
+Netherlands,Robustness,20.968,-6.223,3.723,-0.437,0.575
+Spain,Robustness,3.637,11.107,2.266,0.669,0.335
+Finland,Robustness,16.128,-1.383,2.319,-0.399,0.84
+Portugal,Robustness,10.819,3.925,1.61,0.284,0.794
+Czechia,Robustness,1.991,12.754,2.336,0.582,0.229
+France,Extended pool,12.629,2.116,1.074,0.259,0.932
+Italy,Extended pool,3.581,11.164,2.236,0.587,0.378
+Belgium,Extended pool,9.373,5.372,1.342,0.37,0.852
+Denmark,Excluded,18.296,-3.552,1.666,-0.042,0.816
+Ireland,Excluded,16.634,-1.889,5.082,-0.975,0.835
